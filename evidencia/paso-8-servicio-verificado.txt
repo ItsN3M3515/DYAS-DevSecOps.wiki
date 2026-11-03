@@ -1,0 +1,5 @@
+ActiveState=active
+SubState=running
+FragmentPath=/etc/systemd/system/actions.runner.ItsN3M3515-DYAS-DevSecOps.dyas-powerstation.service
+UnitFileState=enabled
+User=pablo

@@ -1,0 +1,19 @@
+{
+  "unit_and_architecture": {
+    "tests": 60,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "integration": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "domain_line_coverage": {
+    "covered": 71,
+    "missed": 0,
+    "percent": 100.0
+  }
+}

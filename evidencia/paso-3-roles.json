@@ -1,0 +1,20 @@
+[
+  {
+    "check": "consulta_lista",
+    "http_status": 200,
+    "expected": 200,
+    "passed": true
+  },
+  {
+    "check": "consulta_no_crea",
+    "http_status": 403,
+    "expected": 403,
+    "passed": true
+  },
+  {
+    "check": "actuator_env_bloqueado",
+    "http_status": 403,
+    "expected": 403,
+    "passed": true
+  }
+]

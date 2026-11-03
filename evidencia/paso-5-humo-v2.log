@@ -1,0 +1,8 @@
+==> Prueba de humo contra http://localhost:8090
+  ok  health UP
+  ok  versión 1.0.0-v2
+  ok  sin credenciales responde 401
+  ok  reserva creada (585fb61d-7a07-40c9-b95b-3bfa160ebd58)
+  ok  reserva consultada
+  ok  reserva cancelada
+==> Prueba de humo superada

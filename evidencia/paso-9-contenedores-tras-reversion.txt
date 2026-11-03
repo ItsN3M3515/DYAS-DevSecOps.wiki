@@ -1,0 +1,2 @@
+reservas-app-1 Up About a minute (healthy)
+reservas-postgres-1 Up About an hour (healthy)

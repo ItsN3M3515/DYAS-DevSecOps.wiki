@@ -1,0 +1,153 @@
+{
+  "updated_utc": "2026-11-03T02:17:34.471818+00:00",
+  "repository": "https://github.com/ItsN3M3515/DYAS-DevSecOps",
+  "member": {
+    "name": "Pablo Andres Tamayo Gonzalez",
+    "email": "pablotago@unisabana.edu.co",
+    "solo": true,
+    "public_contact_publication_explicitly_approved": true
+  },
+  "deployment_target": "Powerstation (explicitly selected)",
+  "local_credentials": {
+    "generated_with_approval": true,
+    "path": ".env",
+    "mode": "0600",
+    "do_not_print_values": true,
+    "github_secret_transfer_not_yet_approved": false,
+    "github_secrets_transferred_with_explicit_approval": true
+  },
+  "steps": {
+    "1": {
+      "status": "passed",
+      "jdk": "21.0.12.1",
+      "maven": "3.9.16",
+      "default_jdk_preserved": "27",
+      "git_main": "60bf8bf47be53b6e5bc377bd7f5ccdf61805fd8c"
+    },
+    "2": {
+      "status": "passed",
+      "unit_architecture_tests": 60,
+      "integration_tests": 4,
+      "domain_lines_covered": 71,
+      "domain_lines_missed": 0,
+      "architecture_rules": 4
+    },
+    "3": {
+      "status": "passed",
+      "smoke": "reportes/paso-3-humo.log",
+      "roles": "reportes/paso-3-roles.json",
+      "uid": 10001
+    },
+    "4": {
+      "status": "passed_including_github_sast",
+      "k6": {
+        "p95_ms": 6.78,
+        "iterations": 600,
+        "requests": 854,
+        "failed_percent": 0,
+        "checks_percent": 100
+      },
+      "sca_findings": 0,
+      "gitleaks_findings": 0,
+      "image_findings": {
+        "MEDIUM": 27,
+        "LOW": 4,
+        "HIGH": 0,
+        "CRITICAL": 0
+      },
+      "sbom_listed_components": 222
+    },
+    "5": {
+      "status": "passed",
+      "restored_version": "1.0.0-v1",
+      "wrong_version_smoke_exit": 1,
+      "state_directory": "reportes/estado-despliegue-local"
+    },
+    "6": {
+      "status": "ci_and_settings_verified_independent_review_pending",
+      "ci_run": 41561590942,
+      "member_pr": 1,
+      "member_branch": "entrega/preparacion",
+      "ruleset_required_approvals": 1,
+      "ruleset_checks": 5,
+      "bypass_actors": [],
+      "external_fork_workflows_require_approval": true,
+      "dependabot_enabled": true,
+      "manual_requirement": "independent reviewer required; user is solo",
+      "baseline_ci_conclusion": "success",
+      "reviewer_arrangement": "Owner will arrange an independent reviewer"
+    },
+    "7": {
+      "status": "passed_all_four_prs_closed_unmerged",
+      "prs_file": "reportes/paso-7-prs.json",
+      "pr_numbers": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "pr_runs": {
+        "2": 41562169384,
+        "3": 41562177633,
+        "4": 41562185776,
+        "5": 41562195007
+      },
+      "secret_demo_branch_deletion_explicitly_approved": true,
+      "secret_evidence_log": "reportes/github/41562177633/secretos-fallo.log",
+      "secret_evidence_report": "reportes/github/41562177633/secretos/gitleaks.json",
+      "important": "Gitleaks scans --all; remove approved fake-secret branch after preserving evidence, then rerun affected secret checks. Never narrow scanner scope or add exceptions.",
+      "secret_demo_branch_deleted": true,
+      "unrelated_secret_checks_recovered": true,
+      "local_history_removal_demonstration": "reportes/paso-7-secreto-historial.json"
+    },
+    "8": {
+      "status": "runner_online_deployment_enabled_independent_review_pending",
+      "target": "Powerstation",
+      "runner_name": "dyas-powerstation",
+      "labels": [
+        "self-hosted",
+        "linux",
+        "dyas"
+      ],
+      "proposed_runner_path": "/home/pablo/.local/share/github-runners/dyas",
+      "environment": "produccion",
+      "credentials_transfer_requires_explicit_approval": false,
+      "main_merge_requires_independent_approval": true,
+      "credentials_transfer_explicitly_approved": true,
+      "credentials_transferred": true,
+      "runner_registered": true,
+      "runner_version": "2.338.2",
+      "despliegue_enabled": true,
+      "app_url": "http://localhost:8090",
+      "runner_service_installed": true,
+      "runner_service_active": true,
+      "runner_service_enabled": true,
+      "runner_online_verified_utc": "2026-11-03T02:17:34.471818+00:00"
+    },
+    "9": {
+      "status": "pending"
+    },
+    "10": {
+      "status": "drafts_only",
+      "draft_directory": "/home/pablo/Documents/coding/AdS/DYAS-DevSecOps/reportes/wiki-borradores",
+      "draft_count": 7
+    }
+  },
+  "home_lab_gate": {
+    "ready_utc": "2026-11-03T01:30:14Z",
+    "warnings": "two nonblocking permissions in separate DYAS-Docker project"
+  },
+  "instructions": {
+    "continue_steps_in_order": true,
+    "do_not_merge_bad_exercise_prs": true,
+    "do_not_lower_gates_or_add_exceptions": true,
+    "do_not_switch_branches_in_synced_checkout": true,
+    "use_temporary_unsynced_clones_or_github_api_for_exercises": true
+  },
+  "manual_next_action": {
+    "action": "independent approval of PR1",
+    "url": "https://github.com/ItsN3M3515/DYAS-DevSecOps/pull/1",
+    "reviewDecision": "REVIEW_REQUIRED",
+    "then": "merge only after approval and green checks, monitor CD, publish a reviewed release, verify GitHub rollback, finish Wiki"
+  }
+}

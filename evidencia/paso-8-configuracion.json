@@ -1,0 +1,19 @@
+{
+  "runner_name": "dyas-powerstation",
+  "runner_path": "/home/pablo/.local/share/github-runners/dyas",
+  "registered": true,
+  "service_not_started_yet": true,
+  "environment": "produccion",
+  "deployment_policies": [
+    "branch:main",
+    "tag:v*"
+  ],
+  "secret_names": [
+    "POSTGRES_PASSWORD",
+    "GESTOR_CLAVE",
+    "CONSULTA_CLAVE"
+  ],
+  "app_url": "http://localhost:8090",
+  "despliegue_not_enabled_yet": true,
+  "credential_values_displayed": false
+}

@@ -1,0 +1,3 @@
+==> Prueba de humo contra http://localhost:8090
+  ok  health UP
+PRUEBA DE HUMO FALLIDA: se esperaba la versión 9.9.9 y responde {"app":{"version":"1.0.0-v1"}}

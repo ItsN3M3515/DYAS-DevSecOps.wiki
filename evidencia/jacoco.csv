@@ -1,0 +1,18 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.salida.persistencia,RepositorioReservasJpa,0,40,0,0,0,7,0,5,0,5
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.salida.persistencia,ReservaEntidad,0,59,0,0,0,13,0,3,0,3
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.aplicacion,ServicioReservas,0,84,0,2,0,16,0,7,0,6
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.configuracion,SeguridadConfig,6,130,2,2,1,19,2,7,0,7
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.configuracion,ConfiguracionAplicacion,0,13,0,0,0,3,0,3,0,3
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,EstadoReserva,0,15,0,0,0,3,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,ReservaNoEncontradaException,0,6,0,0,0,2,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,SalaOcupadaException,0,5,0,0,0,2,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,ReglaDeNegocioException,0,4,0,0,0,2,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,Reserva,0,260,2,42,0,60,2,38,0,18
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.dominio,ReservaInvalidaException,0,4,0,0,0,2,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.entrada.web,ManejadorErrores,0,18,0,0,0,4,0,4,0,4
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.entrada.web,ReservaController,0,65,0,0,0,13,0,6,0,6
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.entrada.web,ReservaRespuesta,0,47,0,0,0,4,0,2,0,2
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.adaptadores.entrada.web,SolicitudReserva,0,33,0,0,0,2,0,2,0,2
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas.aplicacion.puertos.entrada,NuevaReserva,0,21,0,0,0,1,0,1,0,1
+Taller DevSecOps - Reservas de salas de estudio,edu.unisabana.dyas.reservas,ReservasApplication,5,3,0,0,2,1,1,1,1,1

@@ -1,0 +1,18 @@
+{
+  "commit": "60bf8bf47be53b6e5bc377bd7f5ccdf61805fd8c",
+  "nota": "Despliegue por tag sobre main ya verificado por CI; el PR #1 (solo integrantes.txt) sigue esperando revisión independiente.",
+  "despliegues": [
+    {"tag": "v1.0.0", "run": "https://github.com/ItsN3M3515/DYAS-DevSecOps/actions/runs/41566023549", "conclusion": "success",
+     "imagen": "ghcr.io/itsn3m3515/dyas-devsecops:1.0.0 / sha-60bf8bf", "digest": "sha256:906026f502885e4b588a08aea28c4cfa6af6377b6330dbd3792e96a8d5072f58",
+     "firma": "válida", "version_observada": "1.0.0+sha.60bf8bf",
+     "slo": {"p95_ms": 6.64, "http_req_failed": "0.00%", "checks": "853/853"}},
+    {"tag": "v1.0.1", "run": "https://github.com/ItsN3M3515/DYAS-DevSecOps/actions/runs/41566783037", "conclusion": "success",
+     "imagen": "ghcr.io/itsn3m3515/dyas-devsecops:1.0.1 / sha-60bf8bf", "digest": "sha256:3c46cea2c5eceb59de4f570b6972a4c36d478c9445b0797a4ed9e81f1bfe7190",
+     "firma": "válida", "version_observada": "1.0.1+sha.60bf8bf",
+     "slo": {"p95_ms": 6.52, "http_req_failed": "0.00%", "checks": "800/800"}}
+  ],
+  "reversion_manual": {"run": "https://github.com/ItsN3M3515/DYAS-DevSecOps/actions/runs/41567504485", "conclusion": "success",
+    "desde": "1.0.1+sha.60bf8bf", "hacia": "ghcr.io/itsn3m3515/dyas-devsecops:1.0.0@sha256:906026f502885e4b588a08aea28c4cfa6af6377b6330dbd3792e96a8d5072f58",
+    "firma": "válida", "humo": "ok, versión desplegada 1.0.0+sha.60bf8bf"},
+  "artefactos_slo": ["reportes/github/41566023549/slo/slo.txt", "reportes/github/41566783037/slo/slo.txt"]
+}

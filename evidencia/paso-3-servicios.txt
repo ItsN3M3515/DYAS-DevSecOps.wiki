@@ -1,0 +1,3 @@
+NAME                  IMAGE                  COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+reservas-app-1        reservas:local         "java -XX:MaxRAMPerc…"   app        49 seconds ago   Up 43 seconds (healthy)   0.0.0.0:8090->8080/tcp, [::]:8090->8080/tcp
+reservas-postgres-1   postgres:18.6-alpine   "docker-entrypoint.s…"   postgres   49 seconds ago   Up 48 seconds (healthy)   127.0.0.1:5433->5432/tcp
